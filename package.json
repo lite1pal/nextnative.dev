@@ -46,7 +46,7 @@
     "rehype-autolink-headings": "^7.1.0",
     "rehype-prism-plus": "^2.0.1",
     "rehype-slug": "^6.0.0",
-    "resend": "^4.8.0",
+    "resend": "^6.51.0",
     "stripe": "^20.1.1",
     "tailwind-merge": "^3.0.2",
     "tailwindcss-animate": "^1.0.7",
